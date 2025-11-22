@@ -1,0 +1,11 @@
+# Basic example dictionary (extend as you wish)
+password
+welcome
+dragon
+monkey
+qwerty
+letmein
+football
+iloveyou
+admin
+login
